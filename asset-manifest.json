@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/prismcalc/static/css/main.85f5e4f8.css",
+    "main.js": "/prismcalc/static/js/main.3fa0ec22.js",
+    "static/js/453.2d282abe.chunk.js": "/prismcalc/static/js/453.2d282abe.chunk.js",
+    "index.html": "/prismcalc/index.html",
+    "main.85f5e4f8.css.map": "/prismcalc/static/css/main.85f5e4f8.css.map",
+    "main.3fa0ec22.js.map": "/prismcalc/static/js/main.3fa0ec22.js.map",
+    "453.2d282abe.chunk.js.map": "/prismcalc/static/js/453.2d282abe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.85f5e4f8.css",
+    "static/js/main.3fa0ec22.js"
+  ]
+}
